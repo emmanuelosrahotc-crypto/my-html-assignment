@@ -1,0 +1,196 @@
+body {
+    background-color: #eeeeee;
+    color: #222;
+    font-family: Arial, sans-serif;
+    margin: 20px;
+}
+
+h1 {
+    background-color: #111;
+    color: #d4af37;
+    padding: 20px;
+    text-align: center;
+}
+
+nav {
+    margin: 20px;
+    text-align: center;
+}
+
+nav a {
+    color: #111;
+    margin: 0;
+}
+
+.menu-toggle {
+    display: block;
+    margin: 0 auto;
+}
+
+#main-nav {
+    align-items: center;
+    display: none;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+#main-nav.open {
+    display: flex;
+}
+
+body > p,
+ul,
+table,
+body > form {
+    margin: 20px auto;
+    max-width: 1000px;
+}
+
+.benefits {
+    background-color: white;
+    border: 1px solid #999;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 20px 40px;
+}
+
+.benefits li {
+    flex: 1 1 200px;
+}
+
+h2 {
+    text-align: center;
+}
+
+.filter-box {
+    align-items: center;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+.filter-box label {
+    margin: 0;
+}
+
+#filter-message {
+    width: 100%;
+    text-align: center;
+}
+
+h3 {
+    color: #9a7516;
+    margin-top: 10px;
+}
+
+.car-grid {
+    display: grid;
+    gap: 15px;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+}
+
+.car {
+    background-color: white;
+    border: 1px solid #999;
+    padding: 15px;
+}
+
+img {
+    display: block;
+    height: auto;
+    margin: 10px auto;
+    max-width: 100%;
+}
+
+.table-container {
+    margin: 20px auto;
+    max-width: 1000px;
+    overflow-x: auto;
+}
+
+table {
+    background-color: white;
+    border-collapse: collapse;
+    width: 100%;
+}
+
+th,
+td {
+    border: 1px solid #777;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #111;
+    color: #d4af37;
+}
+
+body > form {
+    background-color: white;
+    border: 1px solid #999;
+    padding: 20px;
+    width: 90%;
+}
+
+label {
+    display: block;
+    margin-bottom: 5px;
+}
+
+input,
+select {
+    margin-bottom: 5px;
+    max-width: 100%;
+    padding: 8px;
+}
+
+button {
+    background-color: #111;
+    color: #d4af37;
+    padding: 10px 20px;
+}
+
+#form-message {
+    color: #9a7516;
+    font-weight: bold;
+}
+
+@media (max-width: 600px) {
+    body {
+        margin: 10px;
+    }
+
+    .menu-toggle {
+        padding: 8px 16px;
+    }
+
+    #main-nav.open {
+        flex-direction: column;
+    }
+
+    .benefits {
+        padding: 15px 25px;
+    }
+
+    .car-grid {
+        grid-template-columns: 1fr;
+    }
+
+    body > form {
+        padding: 15px;
+        width: 100%;
+    }
+
+    input,
+    select {
+        width: 100%;
+    }
+
+    table {
+        font-size: 12px;
+    }
+}
